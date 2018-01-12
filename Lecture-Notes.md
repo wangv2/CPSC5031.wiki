@@ -9,15 +9,8 @@
   * check out "summer of code:
   * Internship fair first week of Feb 
 
-* 
-* 
-* 
-* 
-* 
-  * 
-  * 
-  * 
-  * 
+* Homework notes 
+  * "efficiency class" means theta of what 
  
 Week 2 - 18 January 2018  
 ###
