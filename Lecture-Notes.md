@@ -1,12 +1,23 @@
 # Week 1 - 11 January 2018  
 ###
+* Sequences
+  * Terms - a single entity of the sequence 
+  * arithmetic progression 
+  * geometric progression 
+
+* Stuff for this summer 
+  * check out "summer of code:
+  * Internship fair first week of Feb 
+
 * 
 * 
 * 
 * 
 * 
-* 
-* 
+  * 
+  * 
+  * 
+  * 
  
 Week 2 - 18 January 2018  
 ###
